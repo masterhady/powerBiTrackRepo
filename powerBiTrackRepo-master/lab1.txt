@@ -1,0 +1,12 @@
+1- git clone : --> https://github.com/masterhady/powerBiTrackRepo
+
+2- make your branch by your name: git checkout -b NAME 
+
+3- in your branch: 
+    1- make file that have your name 
+        ahmed.txt  
+    2- in file names:  add your name 
+
+4- push your branch 
+5- merge your branch to the master branch
+6- push to the master 
